@@ -32,7 +32,7 @@ var HIDDEN_CODES = {'C1020000031':1};
 
 function fmt(n){ return n==null ? '—' : (Math.abs(n)>=10000 ? (n/10000).toFixed(1)+'万' : String(n)); }
 function fmtFull(n){ return n==null ? '—' : n.toLocaleString('en-US'); }
-function achClass(a){ if(a==null) return 'heat-none'; if(a<60) return 'heat-lo'; if(a<85) return 'heat-mid'; if(a<=110) return 'heat-ok'; return 'heat-hi'; }
+function achClass(a){ if(a==null) return 'heat-none'; if(a<60) return 'heat-lo'; if(a<90) return 'heat-mid'; if(a<=110) return 'heat-ok'; return 'heat-hi'; }
 function achText(a){ return a==null ? '—' : a.toFixed(1)+'%'; }
 function th(zh,en){ return '<span class="zh">'+zh+'</span><span class="en">'+en+'</span>'; }
 function totRow(h, label, acOnly, colspan){
